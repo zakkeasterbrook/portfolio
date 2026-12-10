@@ -1,6 +1,6 @@
 # Zakk Easterbrook: Portfolio
 
-The build record of **Zakk Easterbrook** (GitHub `zakkeasterbrook`). Full-stack Next.js apps, AI systems, blockchain prototypes, and a timing audit of early Bitcoin blocks.
+Projects by **Zakk Easterbrook** (GitHub zakkeasterbrook), a software developer and Ohio Realtor®. The portfolio covers full-stack web apps, AI tools and blockchain projects, with architecture diagrams and a status for each.
 
 Labels are literal. Nothing is listed as built unless it is. Private source code, credentials and customer data stay private.
 
