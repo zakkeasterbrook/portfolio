@@ -1,8 +1,8 @@
-# Zakk Easterbrook: Developer & Cypherpunk Portfolio
+# Zakk Easterbrook: Portfolio
 
-The technical portfolio of **Zakk Easterbrook** (also searched as Zach Easterbrook; GitHub `zakkeasterbrook`): a coder building AI systems, full-stack Next.js applications, blockchain prototypes and reproducible Bitcoin research.
+The build record of **Zakk Easterbrook** (GitHub `zakkeasterbrook`). Full-stack Next.js apps, AI systems, blockchain prototypes, and a timing audit of early Bitcoin blocks.
 
-This is a living record. Every project has a status label and an evidence level. Nothing is listed as built unless it is; proposed work is marked proposed. Private source code, credentials and customer data are not published.
+Labels are literal. Nothing is listed as built unless it is. Private source code, credentials and customer data stay private.
 
 ## Status labels
 
@@ -24,8 +24,8 @@ Evidence levels: **Public repo** (code you can read), **Source private** (exists
 | [Spotboom](projects/spotboom/README.md) | AI video SaaS | Deployed | Live site; source private |
 | [AtomChain](projects/atomchain/README.md) | Custom blockchain, Python | Working prototype | Source not public |
 | [Ascend](projects/ascend/README.md) | Solana Devnet token launcher | Working prototype (Devnet) | Source not public |
-| [Patoshi Timing Audit](projects/patoshi-timing-audit/README.md) | Bitcoin research | Reproducible research | [Public repo](https://github.com/zakkeasterbrook/-patoshi-timing-audit), v1.0.0 |
-| [PA5](projects/pa5/README.md) | AI inference research | Research (preliminary) | [Public repo](https://github.com/zakkeasterbrook/PA5), v0.1.0 |
+| [Patoshi Timing Audit](projects/patoshi-timing-audit/README.md) | Timing audit of early Bitcoin blocks | Reproducible research | [Public repo](https://github.com/zakkeasterbrook/-patoshi-timing-audit), v1.0.0 |
+| [PA5](projects/pa5/README.md) | AI inference study | Research (preliminary) | [Public repo](https://github.com/zakkeasterbrook/PA5), v0.1.0 |
 | [Open Problems Lab](projects/open-problems-lab/README.md) | Research framework | Early stage | [Public repo](https://github.com/zakkeasterbrook/open-problems-lab) |
 | [Bitchat Windows](projects/bitchat-windows/README.md) | P2P LAN chat, C# | Working prototype | [Public repo](https://github.com/zakkeasterbrook/bitchat-windows) |
 | [Agent Foundry](projects/agent-foundry/README.md) | Multi-agent framework | Architecture exploration | [Public repo](https://github.com/zakkeasterbrook/agent-foundry) |
@@ -36,12 +36,12 @@ Evidence levels: **Public repo** (code you can read), **Source private** (exists
 ## Documents
 
 - [SKILLS.md](SKILLS.md): evidence-graded skills matrix
-- [RESEARCH.md](RESEARCH.md): research methodology and reproducibility standards
+- [RESEARCH.md](RESEARCH.md): method and reproducibility standards
 - [EXPERIENCE.md](EXPERIENCE.md): background beyond software
 - [VERIFICATION.md](VERIFICATION.md): how claims here are checked
 - [SECURITY.md](SECURITY.md): what is deliberately not published
 
-## Method in one paragraph
+## Method
 
 Use primary data. Preserve provenance and checksums. Re-implement independently and compare outputs. Publish limitations next to results. Do not attribute identity from circumstantial evidence.
 

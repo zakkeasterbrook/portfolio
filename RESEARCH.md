@@ -22,7 +22,7 @@ Applies to the [Patoshi Timing Audit](projects/patoshi-timing-audit/README.md), 
 - Figures generated from code
 - Attribution to prior work, and a changelog or erratum when something is wrong
 
-## Early Bitcoin research interests
+## Early Bitcoin interests
 
 Early network activity, genesis-era mining, header and timestamp structure, coinbase and nonce patterns, historical software comparison, archived forum and mailing-list sources, message-signature verification. Only work with a public repository is presented as published.
 
